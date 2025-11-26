@@ -1,0 +1,19 @@
+name: 'GCP Pub/Sub Delete Subscription'
+description: 'Delete Google Cloud Pub/Sub subscriptions'
+author: 'predictr-io'
+
+branding:
+  icon: 'x-circle'
+  color: 'red'
+
+inputs:
+  project-id:
+    description: 'GCP project ID'
+    required: true
+  subscription-name:
+    description: 'Pub/Sub subscription name (not the full path, just the subscription name)'
+    required: true
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
